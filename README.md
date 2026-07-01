@@ -1,11 +1,11 @@
-# Hi there 👋, I'm Your Name
+# Hi there 👋, I'm Rashmi Ranjan Mishra
 
 ### 🚀 About Me
 - 💻 Software Developer | Full Stack Developer | AI Enthusiast
 - 🌱 Currently learning: React, Node.js, Docker
 - 🔭 Working on: Awesome Projects
 - 💬 Ask me about: JavaScript, Python, Git
-- 📫 Reach me: your.email@example.com
+- 📫 Reach me: rashmiranjanmishra398pro@gmail.com
 - ⚡ Fun fact: I love solving coding challenges.
 
 ---
@@ -39,17 +39,17 @@
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rashmiranjanmishra398pro-dev&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rashmiranjanmishra398pro-dev&layout=compact&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=rashmiranjanmishra398pro-dev&theme=tokyonight)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=rashmiranjanmishra398pro-dev&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
@@ -65,15 +65,15 @@
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rashmiranjanmishra398pro-dev)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=firefox)](https://yourwebsite.com)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/YOUR_USERNAME)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/rashmiranjanmishra398pro-dev)
 
 ---
 
 ## 👀 Profile Views
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=rashmiranjanmishra398pro-dev&style=for-the-badge)
 
 ---
 
